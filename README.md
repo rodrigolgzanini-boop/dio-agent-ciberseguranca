@@ -1,142 +1,107 @@
-# 🤖 DIO Agent
+# DIO Agent · Mentoria em cibersegurança
 
-> Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
+Como saber se a correção de um login realmente funcionou? Neste laboratório, o nome fictício **D'Ávila** revela uma falha que passaria despercebida num teste só com “Ana”. A revisão também encontrou um ponto cego nos testes de senha. A [conversa com o agente](evidencias/conversas.md) mostra como isso mudou o código.
 
-O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
+Esta especialização do [DIO Agent](https://github.com/digitalinnovationone/dio-agent) usa instruções em Markdown, sem treinar um modelo. O objetivo é praticar decisões de segurança que um iniciante consiga justificar em uma entrevista, da primeira pergunta à verificação da correção.
 
-Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
+![Resultados do laboratório de login e dos testes dos mentores](evidencias/resultado.svg)
 
----
+[Conversas e análise](evidencias/conversas.md) · [Saída dos testes](evidencias/testes.txt) · [Leitura no Hermes](evidencias/hermes.txt) · [Instalação dos plugins](evidencias/plugins.txt)
 
-## ✨ Três palavras para começar
+## Três mentores para três tarefas
 
-- 🧠 **Agente de IA:** um chatbot responde perguntas. Um *agente* vai além: lê, planeja e executa passos para ajudar você a alcançar um objetivo. É a diferença entre alguém que explica o caminho e alguém que caminha junto com você.
-- 🖥️ **Harness:** é o programa onde o agente roda. O agente é o mentor, e o harness é a sala onde vocês se encontram. O mesmo mentor atende em salas diferentes, por isso o DIO Agent funciona em vários harnesses.
-- 🧩 **Skill:** é uma habilidade do agente, descrita em um guia passo a passo. Você não precisa chamar a skill: o agente percebe o que você precisa e usa a certa sozinho.
+| Skill | Quando usar | Primeira mensagem sugerida |
+| --- | --- | --- |
+| [AppSec](skills/vulnerability-analysis/README.md) | Revisar uma aplicação ou configuração e validar uma correção | Meu servidor Ubuntu de laboratório está exposto à internet. O que faço primeiro? |
+| [SOC](skills/blue-team-mentor/README.md) | Investigar um alerta a partir de eventos fictícios ou anonimizados | Cinco falhas seguidas de um sucesso geraram dois alertas no meu laboratório. Isso prova invasão? |
+| [Carreira](skills/cyber-career/README.md) | Planejar estudos, montar um portfólio e praticar entrevistas | Tenho quatro horas por semana, Windows e orçamento zero. Quero minha primeira vaga em segurança. Por onde começo? |
 
-Esses e outros termos estão no [Glossário](docs/glossary.md).
+Para começar, abra o projeto no Codex ou Hermes e envie uma das mensagens. O mentor usa o contexto disponível. Quando falta uma informação decisiva, faz uma pergunta de cada vez e aguarda.
 
----
+## Como rodar no terminal do VS Code
 
-## 🚀 Comece em 3 passos
+Clone o repositório e entre na pasta. Se preferir baixar o ZIP no GitHub, extraia o conteúdo, abra a pasta que contém [AGENTS.md](AGENTS.md) no VS Code e escolha **Terminal → Novo Terminal**.
 
-### 1️⃣ Instale um harness
-
-Recomendamos o **Google Antigravity**, que tem limites de uso generosos para quem está começando. Mas qualquer harness da lista funciona: escolha um e siga a instalação da documentação oficial dele.
-
-| Harness | Documentação oficial |
-|---------|----------------------|
-| Google Antigravity (recomendado) | https://antigravity.google/docs |
-| Claude Code | https://code.claude.com/docs |
-| Codex | https://developers.openai.com/codex |
-| OpenCode | https://opencode.ai/docs |
-| Hermes | https://hermes-agent.nousresearch.com/docs |
-
-### 2️⃣ Baixe o DIO Agent e abra no harness
-
-Baixe este repositório do jeito mais simples para você:
-
-- **Com Git:** no terminal, rode `git clone https://github.com/digitalinnovationone/dio-agent.git`
-- **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
-
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
-
-### 3️⃣ Converse
-
-Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [modelos de prompt](#-modelos-de-prompt) abaixo: quanto mais contexto você dá, melhor o agente ajuda.
-
----
-
-## 🧩 As skills do agente
-
-| Skill | Para que serve | Experimente pedir |
-|-------|----------------|-------------------|
-| [Plano de estudos](skills/study-plan/SKILL.md) | Organiza o que estudar, em que ordem e em quanto tempo | "Quero concluir este Bootcamp em 2 meses, me ajuda?" |
-| [Destravar desafio](skills/unblock-challenge/SKILL.md) | Conduz você até a solução de um desafio, sem dar a resposta pronta | "Travei nesse desafio, me ajuda?" |
-| [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
-| [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
-| [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
-| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
-
-A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
-
----
-
-## 📝 Modelos de prompt
-
-Copie, preencha o que está entre colchetes e envie. Não precisa de formato perfeito: o agente pede mais detalhes se precisar.
-
-**🗺️ Plano de estudos**
-
-```
-Quero montar um plano de estudos.
-- Meu objetivo: [ex: ser dev back-end, concluir um Bootcamp]
-- O que quero fazer na DIO: [link ou nome do Bootcamp, Formação, Aceleração ou Carreira]
-- O que já tenho: [um plano de ação ou de estudos, se tiver]
-- Meu nível hoje: [iniciante, intermediário, avançado]
-- Tempo disponível: [ex: 1 hora por dia, de segunda a sexta]
+```powershell
+git clone https://github.com/rodrigolgzanini-boop/dio-agent-ciberseguranca.git
+cd dio-agent-ciberseguranca
 ```
 
-**🔓 Destravar desafio**
+### Conversar com o agente
 
-```
-Estou travado em um Desafio de [Código, Projeto ou Criativo] da DIO.
-- O que o desafio pede: [cole o enunciado ou, no Desafio de Projeto, o link do repositório do desafio]
-- Onde eu travei: [explique o ponto da dificuldade]
-- Meu código ou repositório: [cole o código ou o link, se tiver]
-Me ajuda a destravar sem dar a resposta pronta.
-```
+Escolha um dos programas abaixo. Inicie a sessão na raiz do projeto, onde o programa consegue ler as instruções. Em caso de dúvida, comece a mensagem com “Leia o AGENTS.md e atue como DIO Agent”.
 
-**💡 Explicar conceito**
+| Programa | Preparação | Comando na pasta |
+| --- | --- | --- |
+| [Hermes](https://hermes-agent.nousresearch.com/docs/) | Siga a instalação oficial e use `hermes model` para escolher um provedor autorizado | `hermes` |
+| [Codex](https://developers.openai.com/codex/) | Instale o Codex CLI e entre com sua conta | `codex` |
 
-```
-Me explica o conceito de [ex: API, laço de repetição, herança].
-- Meu nível: [nunca vi, já ouvi falar, quero aprofundar]
-```
+O laboratório em Python também funciona sozinho, sem conta de IA, máquina virtual ou acesso à rede. As conversas registradas ocorreram no Codex. No Hermes, o teste confirmou que o carregador de contexto encontrou as três linhas do AGENTS.md. Esse teste não fez chamada a modelo.
 
-**🧭 Caminho AI Builder**
+### Rodar e conferir o laboratório
 
-```
-Quero escolher meu próximo passo na Carreira AI Builder.
-- O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
-- Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
-- Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
+Use Python 3.12 ou mais recente com SQLite e suporte a `hashlib.scrypt`. O código usa apenas a biblioteca padrão. No PowerShell, execute os dois comandos abaixo. No Linux ou macOS, substitua `py -3` por `python3`.
+
+```powershell
+py -3 app.py
+py -3 -m unittest -v
 ```
 
----
+O resultado esperado é `True` para o nome com apóstrofo, `False` para a senha incorreta e `OK` ao fim dos 11 testes. O [laboratório](laboratorio.py) cria duas contas fictícias com senhas de exercício distintas, usa um banco em memória e descarta os dados ao encerrar. As senhas de demonstração são públicas e exclusivas deste exemplo.
 
-## 🔄 Mantenha o DIO Agent atualizado
+## O que mudou no login
 
-O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, dentro da pasta (ou peça para o próprio agente rodar). Se baixou o .zip, baixe de novo.
+Na [versão inicial](antes/app.py), o nome fornecido pela pessoa entrava no próprio texto da consulta. Um apóstrofo legítimo encerrava a cadeia de caracteres cedo demais. Uma entrada que afete a estrutura da consulta pode alterar qual registro é selecionado. A senha ainda passa por uma verificação separada. O erro observado não demonstra que alguém entrou sem senha.
 
----
+Na [versão corrigida](app.py), o SQL fica constante. O driver recebe o nome em uma tupla separada. A vírgula em `(nome,)` cria uma tupla de um só item.
 
-## 🗂️ Estrutura do repositório
-
-```
-dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
-├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
-└── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+```python
+registro = banco.execute(
+    "SELECT sal, resumo FROM contas WHERE nome = ?", (nome,)
+).fetchone()
 ```
 
----
+| Verificação | Resultado |
+| --- | --- |
+| Nome simples | Aceito nas duas versões com a senha correspondente |
+| Nome com apóstrofo | Erro reproduzido na primeira versão e login legítimo aceito na segunda |
+| Senha trocada entre contas | Recusa nos dois sentidos na versão corrigida |
+| Separação de dados e SQL | O teste inspecionou a chamada ao driver para os dois nomes e confirmou o mesmo SQL com parâmetros distintos |
 
-## 🤝 Contribua
+**Conclusão.** A injeção SQL foi mitigada na consulta revisada. Os [testes do login](test_login.py) cobrem essa fronteira. Este exemplo não oferece um serviço web e não avalia sessões, autorização ou segurança de uma aplicação inteira.
 
-Tem uma ideia de skill? Veja [como criar uma skill](skills/README.md) e abra um pull request.
+A classificação da fraqueza é [CWE-89](https://cwe.mitre.org/data/definitions/89.html). A técnica [MITRE ATT&CK T1190](https://attack.mitre.org/techniques/T1190/) seria relevante se uma aplicação exposta ao público fosse explorada para acesso inicial. O exercício local não demonstrou essa situação. Consulte também a [documentação do SQLite no Python](https://docs.python.org/3/library/sqlite3.html#how-to-use-placeholders-to-bind-values-in-sql-queries) e o [guia de prevenção da OWASP](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html).
 
----
+## Melhoria escolhida e arquivos alterados
 
-## 💬 Sobre este projeto
+A melhoria principal é um **relatório comparável em sete campos**. O mentor registra escopo e evidência, mecanismo, impacto, probabilidade, severidade, correção e validação com risco residual. Uma matriz qualitativa explica a prioridade. Quando não há dados suficientes, o agente pede contexto e deixa a classificação em aberto.
 
-O DIO Agent foi criado para acompanhar você nos Bootcamps e Formações da DIO. A ideia é simples: aprender na era da IA fica mais fácil quando você tem um mentor disponível a qualquer hora.
+| Arquivo | Responsabilidade |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) e [persona](agent/persona.md) | Encaminhar a conversa e perguntar antes de agir |
+| [Base de segurança](agent/knowledge/security-basics.md) | Conceitos, tríade, matriz de risco e boas práticas |
+| [Roteiro de AppSec](skills/vulnerability-analysis/SKILL.md) | Analisar, corrigir e verificar novamente |
+| [Roteiro de SOC](skills/blue-team-mentor/SKILL.md) | Comparar hipóteses e decidir quando escalar |
+| [Roteiro de carreira](skills/cyber-career/SKILL.md) | Transformar uma meta em exercícios com critérios de conclusão |
+| [Verificações dos mentores](test_mentores.py) | Conferir cabeçalhos, registro e equivalência das cópias distribuídas |
 
-Bons estudos, e vem com a gente. 🚀
+## Usar os plugins em outros projetos do Codex
+
+Esta pasta já funciona com o AGENTS.md. Para reutilizar os mentores fora dela, o [catálogo local](.agents/plugins/marketplace.json) oferece [appsec-dio](plugins/appsec-dio/.codex-plugin/plugin.json), [soc-dio](plugins/soc-dio/.codex-plugin/plugin.json) e [carreira-cyber](plugins/carreira-cyber/.codex-plugin/plugin.json). Os plugins contêm roteiros e referências em Markdown. Não precisam de serviços externos próprios.
+
+Com o Codex CLI instalado, confira o [instalador opcional](instalar-plugins.ps1) e execute-o na raiz do repositório ou use os comandos equivalentes abaixo.
+
+```powershell
+codex plugin marketplace add .
+codex plugin add appsec-dio@mentores-dio
+codex plugin add soc-dio@mentores-dio
+codex plugin add carreira-cyber@mentores-dio
+```
+
+Abra uma nova sessão do Codex. Experimente `$vulnerability-analysis`, `$blue-team-mentor` ou `$cyber-career` seguido de sua pergunta. Mantenha a pasta no mesmo local para futuras atualizações do catálogo. Quem editar os roteiros deve atualizar as cópias correspondentes em [plugins](plugins) e rodar a suíte novamente.
+
+## O que o exercício ensinou
+
+Um teste com nome simples passou até na versão problemática. O nome com apóstrofo mostrou o defeito, e a inspeção dos parâmetros explicou por que a correção funciona. A revisão de senhas trouxe outra lição. Com a mesma senha nas duas contas, seria difícil perceber uma troca de registros. Agora o teste cobre esse erro explicitamente.
+
+Para estudar hacking ético, pratique apenas em ambientes próprios ou com autorização expressa e escopo definido. Use dados fictícios, pare se surgirem informações reais e comunique eventuais achados ao responsável em canal privado. A [trilha de quatro semanas](evidencias/conversas.md#4-como-transformar-o-laboratório-em-portfólio) propõe exercícios de segurança defensiva com orçamento zero.
