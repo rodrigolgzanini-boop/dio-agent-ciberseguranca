@@ -1,0 +1,14 @@
+{
+  "name": "carreira-cyber",
+  "version": "1.0.0",
+  "description": "Monte laboratórios, prepare seu portfólio e pratique entrevistas.",
+  "author": {
+    "name": "rodrigolgzanini-boop"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Carreira em cibersegurança",
+    "shortDescription": "Monte laboratórios, prepare seu portfólio e pratique entrevistas.",
+    "category": "Education"
+  }
+}
