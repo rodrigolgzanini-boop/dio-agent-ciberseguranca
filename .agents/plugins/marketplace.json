@@ -1,0 +1,44 @@
+{
+  "name": "mentores-dio",
+  "interface": {
+    "displayName": "Mentores de cibersegurança"
+  },
+  "plugins": [
+    {
+      "name": "appsec-dio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/appsec-dio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    },
+    {
+      "name": "soc-dio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/soc-dio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    },
+    {
+      "name": "carreira-cyber",
+      "source": {
+        "source": "local",
+        "path": "./plugins/carreira-cyber"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}
