@@ -1,0 +1,14 @@
+{
+  "name": "soc-dio",
+  "version": "1.0.0",
+  "description": "Investigue alertas e separe indícios de incidentes confirmados.",
+  "author": {
+    "name": "rodrigolgzanini-boop"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mentor de SOC",
+    "shortDescription": "Investigue alertas e separe indícios de incidentes confirmados.",
+    "category": "Education"
+  }
+}
