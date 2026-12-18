@@ -1,0 +1,14 @@
+{
+  "name": "appsec-dio",
+  "version": "1.0.0",
+  "description": "Revise código e valide correções com dados fictícios.",
+  "author": {
+    "name": "rodrigolgzanini-boop"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mentor de AppSec",
+    "shortDescription": "Revise código e valide correções com dados fictícios.",
+    "category": "Education"
+  }
+}
