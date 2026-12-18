@@ -1,0 +1,23 @@
+Python 3.12.16 / SQLite em memória / Windows
+
+$ python app.py
+Nome com apóstrofo aceito: True
+Senha incorreta aceita: False
+
+$ python -m unittest -v
+test_antes_apostrofo_provoca_erro (test_login.LoginLocal.test_antes_apostrofo_provoca_erro) ... ok
+test_antes_e_depois_nome_simples (test_login.LoginLocal.test_antes_e_depois_nome_simples) ... ok
+test_campos_vazios (test_login.LoginLocal.test_campos_vazios) ... ok
+test_conta_desconhecida (test_login.LoginLocal.test_conta_desconhecida) ... ok
+test_depois_apostrofo_e_aceito (test_login.LoginLocal.test_depois_apostrofo_e_aceito) ... ok
+test_login_preserva_dados (test_login.LoginLocal.test_login_preserva_dados) ... ok
+test_senha_incorreta (test_login.LoginLocal.test_senha_incorreta) ... ok
+test_senhas_nao_se_confundem_entre_contas (test_login.LoginLocal.test_senhas_nao_se_confundem_entre_contas) ... ok
+test_sql_constante_e_parametro_separado (test_login.LoginLocal.test_sql_constante_e_parametro_separado) ... ok
+test_plugins_reproduzem_roteiros (test_mentores.Mentores.test_plugins_reproduzem_roteiros) ... ok
+test_registro_e_cabecalhos (test_mentores.Mentores.test_registro_e_cabecalhos) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 9.441s
+
+OK

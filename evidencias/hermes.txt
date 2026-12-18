@@ -1,0 +1,7 @@
+Hermes / Python 3.14.5
+Leitura local do contexto, sem chamada a modelo
+AGENTS.md: True
+Tabela de mentores
+| Análise de vulnerabilidades | quer revisar código, configuração ou exposição e validar uma correção | `skills/vulnerability-analysis/SKILL.md` |
+| Triagem de alertas | quer investigar logs ou entender um alerta de segurança | `skills/blue-team-mentor/SKILL.md` |
+| Carreira em cibersegurança | quer praticar hacking ético, preparar uma entrevista ou planejar a primeira vaga | `skills/cyber-career/SKILL.md` |

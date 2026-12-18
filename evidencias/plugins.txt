@@ -1,0 +1,7 @@
+Codex CLI 0.154.0 | Windows | perfil de teste isolado
+Seleção das mensagens de instalação, sem caminhos de usuário
+
+Added plugin `appsec-dio` from marketplace `mentores-dio`.
+Added plugin `soc-dio` from marketplace `mentores-dio`.
+Added plugin `carreira-cyber` from marketplace `mentores-dio`.
+Abra uma nova sessao do Codex para usar os mentores.

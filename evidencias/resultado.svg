@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 308" width="960" height="308" role="img" aria-labelledby="tit desc">
+<title id="tit">Laboratório de AppSec · 11 verificações aprovadas</title>
+<desc id="desc">O login de D'Ávila antes gerava erro. Após separar o parâmetro, a senha correta funciona e a senha de outra conta é recusada. Nove testes de login e dois de estrutura passaram.</desc>
+<rect width="960" height="308" rx="18" fill="#101f30"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f7fafc">
+<g font-size="14" font-weight="700" fill="#6addc1" letter-spacing="2">
+<text x="34" y="38">APPSEC   /   SQLITE EM MEMÓRIA</text>
+<text x="920" y="38" text-anchor="end" fill="#b5c7db">RELATÓRIO DE TESTES</text></g>
+<text x="34" y="88" font-size="31" font-weight="700">Um apóstrofo revelou a falha no login</text>
+<path d="M34 115H925M34 222H925" stroke="#395168"/>
+<g font-size="15" fill="#b5c7db"><text x="34" y="149">Entrada legítima</text><text x="295" y="149">Antes · concatenação</text><text x="632" y="149">Depois · parâmetro</text></g>
+<g font-family="Consolas,monospace" font-weight="700" font-size="24">
+<text x="34" y="187">D'Ávila</text><text x="295" y="187" fill="#ffbf87">OperationalError</text><text x="632" y="187" fill="#6addc1">Login aceito</text></g>
+<g font-size="18" font-weight="600"><circle cx="46" cy="264" r="12" fill="#6addc1"/><path d="m40 264 4 4 8-9" stroke="#101f30" stroke-width="3" fill="none"/>
+<text x="69" y="270">11 testes aprovados</text><text x="295" y="270" fill="#c5d5e6">9 de login</text><text x="632" y="270" fill="#c5d5e6">2 de estrutura e plugins</text></g></g></svg>
